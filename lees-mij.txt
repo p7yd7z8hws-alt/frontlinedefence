@@ -1,0 +1,15 @@
+FRONTLINE DEFENSE - zo zet je het online (gratis)
+
+Optie A, het makkelijkst (Netlify Drop):
+1. Ga naar https://app.netlify.com/drop
+2. Sleep de hele map 'frontline-pwa' (of de zip) op de pagina.
+3. Je krijgt meteen een link. Stuur die naar iedereen.
+
+Optie B (Cloudflare Pages of GitHub Pages): upload de bestanden uit deze map.
+
+Spelers openen de link op hun telefoon en kiezen:
+- iPhone (Safari): Deel-knop > Zet op beginscherm
+- Android (Chrome): menu > App installeren
+
+De eerste keer moet er internet zijn. Daarna werkt het ook offline.
+De ranglijst werkt alleen binnen Claude. Op een eigen link staat er 'not available'.
